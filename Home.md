@@ -5,3 +5,7 @@ Welcome to the BigData wiki!
 3. Hadoop basic commands.
 4. Hive setup commands and HiveQL query.
 5. BigData technology stack.
+
+
+
+
